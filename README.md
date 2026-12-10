@@ -110,3 +110,14 @@ Application documentation: https://coder.com/docs/v2/latest
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Metrics
+
+`imageroot/bin/export-metrics` exports Prometheus metrics through the NS8 node
+exporter (run every 5 minutes, no HTTP port is opened): `coder_module_info`,
+`coder_module_configured`, `coder_containers_running` and
+`coder_containers_total`.
+
+Metrics are on by default. Disable them per instance with
+`redis-exec HSET module/<module_id>/metrics enabled 0`, re-enable with
+`enabled 1`; `METRICS_ENABLED=0` in the module environment also disables them.
