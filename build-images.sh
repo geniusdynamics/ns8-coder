@@ -18,7 +18,7 @@ reponame="coder"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/coder/coder
-CODER_VERSION=v2.8.3
+CODER_VERSION=v2.40.1
 # Create a new empty container image
 container=$(buildah from scratch)
 
